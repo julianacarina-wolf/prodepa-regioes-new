@@ -1,0 +1,9 @@
+{
+  "name": "PRODEPA - Infraestrutura por Município",
+  "short_name": "PRODEPA Regiões",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef2f5",
+  "theme_color": "#006b3c",
+  "icons": []
+}
