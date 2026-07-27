@@ -1,0 +1,8 @@
+export const $=id=>document.getElementById(id);
+export const texto=v=>v==null?'':String(v).trim();
+export const norm=v=>texto(v).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase();
+export const esc=v=>texto(v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+export const currency=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'});
+export function numero(v){if(typeof v==='number')return Number.isFinite(v)?v:0;let s=texto(v).replace(/R\$/gi,'').replace(/\s/g,'');if(s.includes(',')&&s.includes('.'))s=s.lastIndexOf(',')>s.lastIndexOf('.')?s.replace(/\./g,'').replace(',','.'):s.replace(/,/g,'');else if(s.includes(','))s=s.replace(/\./g,'').replace(',','.');return Number(s)||0}
+export function preparar(lista){const seen=new Set();return (lista||[]).map(r=>({municipio:texto(r.municipio||r['Município']),backbone:texto(r.backbone||r['Backbone']),ultimaMilha:texto(r.ultimaMilha||r['Última milha']),atendido:norm(r.atendido||r['Atendido']).startsWith('S')?'SIM':'NÃO',mesorregiao:texto(r.mesorregiao||r['Mesorregião']),regiaoIntegracao:texto(r.regiaoIntegracao||r['Região de Integração']),atualizacao:texto(r.atualizacao||r['Atualização']),preco:numero(r.preco||r['Preço'])})).filter(r=>r.municipio&&!seen.has(norm(r.municipio))&&seen.add(norm(r.municipio))).sort((a,b)=>a.municipio.localeCompare(b.municipio,'pt-BR'))}
+export function download(nome,conteudo,tipo='text/plain;charset=utf-8'){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([conteudo],{type:tipo}));a.download=nome;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
