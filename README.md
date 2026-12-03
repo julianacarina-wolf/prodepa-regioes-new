@@ -1,4 +1,4 @@
-# PRODEPA Regiões v2.0
+# PRODEPA Regiões v2.1
 
 Versão modular com consulta, dashboard por cores, mapa gerencial, impressão em PDF e painel administrativo.
 
@@ -13,3 +13,10 @@ O preço médio fica oculto por padrão. Após autenticação, o administrador p
 3. Envie o conteúdo desta pasta para a raiz do repositório `prodepa-regioes-new`.
 4. Publique o GitHub Pages pela branch `main`, pasta `/ (root)`.
 5. Atualize com `Ctrl+F5`.
+
+
+## Atualização v2.1
+- Destaque visual de atendimento: SIM em verde e NÃO em vermelho.
+- Diferenciação visual das tecnologias: Fibra, Rádio, Satélite e Outros.
+- Destaque suave das linhas da consulta.
+- Estilos preservados na impressão/PDF.
