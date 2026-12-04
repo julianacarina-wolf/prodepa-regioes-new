@@ -6,8 +6,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "TOCANTINS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 87.51
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "ABEL FIGUEIREDO",
@@ -16,8 +15,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "RIO CAPIM",
-    "atualizacao": "JUNHO 2026",
-    "preco": 65.28
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "ACARA",
@@ -26,8 +24,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "TOCANTINS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 87.51
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "AFUA",
@@ -36,8 +33,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "MARAJÓ",
     "regiaoIntegracao": "MARAJÓ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.59
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "AGUA AZUL DO NORTE",
@@ -46,8 +42,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "MARAJÓ",
     "regiaoIntegracao": "ARAGUAIA",
-    "atualizacao": "JUNHO 2026",
-    "preco": 69.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "ALENQUER",
@@ -56,8 +51,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "BAIXO AMAZONAS",
     "regiaoIntegracao": "BAIXO AMAZONAS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 72.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "ALMEIRIM",
@@ -66,8 +60,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "BAIXO AMAZONAS",
     "regiaoIntegracao": "BAIXO AMAZONAS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 72.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "ALTAMIRA",
@@ -76,8 +69,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDOESTE",
     "regiaoIntegracao": "XINGU",
-    "atualizacao": "JUNHO 2026",
-    "preco": 76.32
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "ANAJAS",
@@ -86,8 +78,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "MARAJÓ",
     "regiaoIntegracao": "MARAJÓ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.59
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "ANANINDEUA",
@@ -96,8 +87,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "METROPOLITANA",
     "regiaoIntegracao": "GUAJARÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 69.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "ANAPU",
@@ -106,8 +96,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDOESTE",
     "regiaoIntegracao": "XINGU",
-    "atualizacao": "JUNHO 2026",
-    "preco": 76.32
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "AUGUSTO CORREA",
@@ -116,8 +105,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAETÉ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.38
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "AURORA DO PARA",
@@ -126,8 +114,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAPIM",
-    "atualizacao": "JUNHO 2026",
-    "preco": 65.28
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "AVEIRO",
@@ -136,8 +123,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDOESTE",
     "regiaoIntegracao": "TAPAJÓS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 87.51
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "BAGRE",
@@ -146,8 +132,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "MARAJÓ",
     "regiaoIntegracao": "MARAJÓ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.59
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "BAIAO",
@@ -156,8 +141,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "TOCANTINS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 87.51
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "BANNACH",
@@ -166,8 +150,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "ARAGUAIA",
-    "atualizacao": "JUNHO 2026",
-    "preco": 69.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "BARCARENA",
@@ -176,8 +159,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "METROPOLITANA",
     "regiaoIntegracao": "TOCANTINS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 87.51
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "BELEM",
@@ -186,8 +168,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "METROPOLITANA",
     "regiaoIntegracao": "GUAJARÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 69.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "BELTERRA",
@@ -196,8 +177,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "BAIXO AMAZONAS",
     "regiaoIntegracao": "BAIXO AMAZONAS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 72.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "BENEVIDES",
@@ -206,8 +186,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "METROPOLITANA",
     "regiaoIntegracao": "GUAJARÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 69.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "BOM JESUS DO TOCANTINS",
@@ -216,8 +195,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "CARAJÁS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 74.4
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "BONITO",
@@ -226,8 +204,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAETÉ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.38
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "BRAGANCA",
@@ -236,8 +213,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAETÉ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.38
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "BRASIL NOVO",
@@ -246,8 +222,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDOESTE",
     "regiaoIntegracao": "XINGU",
-    "atualizacao": "JUNHO 2026",
-    "preco": 76.32
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "BREJO GRANDE DO ARAGUAIA",
@@ -256,8 +231,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "CARAJÁS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 74.4
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "BREU BRANCO",
@@ -266,8 +240,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "LAGO DE TUCURUÍ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 79.99
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "BREVES",
@@ -276,8 +249,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "MARAJÓ",
     "regiaoIntegracao": "MARAJÓ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.59
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "BUJARU",
@@ -286,8 +258,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "METROPOLITANA",
     "regiaoIntegracao": "RIO CAPIM",
-    "atualizacao": "JUNHO 2026",
-    "preco": 65.28
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "CACHOEIRA DO ARARI",
@@ -296,8 +267,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "MARAJÓ",
     "regiaoIntegracao": "MARAJÓ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.59
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "CACHOEIRA DO PIRIA",
@@ -306,8 +276,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAETÉ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.38
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "CAMETA",
@@ -316,8 +285,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "TOCANTINS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 87.51
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "CANAA DOS CARAJAS",
@@ -326,8 +294,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "CARAJÁS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 74.4
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "CAPANEMA",
@@ -336,8 +303,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAETÉ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.38
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "CAPITAO POCO",
@@ -346,8 +312,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAPIM",
-    "atualizacao": "JUNHO 2026",
-    "preco": 65.28
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "CASTANHAL",
@@ -356,8 +321,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "METROPOLITANA",
     "regiaoIntegracao": "GUAMÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 77.04
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "CHAVES",
@@ -366,8 +330,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "MARAJÓ",
     "regiaoIntegracao": "MARAJÓ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.59
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "COLARES",
@@ -376,8 +339,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "GUAMÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 77.04
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "CONCEICAO DO ARAGUAIA",
@@ -386,8 +348,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "ARAGUAIA",
-    "atualizacao": "JUNHO 2026",
-    "preco": 69.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "CONCORDIA DO PARA",
@@ -396,8 +357,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAPIM",
-    "atualizacao": "JUNHO 2026",
-    "preco": 65.28
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "CUMARU DO NORTE",
@@ -406,8 +366,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "ARAGUAIA",
-    "atualizacao": "JUNHO 2026",
-    "preco": 69.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "CURIONOPOLIS",
@@ -416,8 +375,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "CARAJÁS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 74.4
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "CURRALINHO",
@@ -426,8 +384,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "MARAJÓ",
     "regiaoIntegracao": "MARAJÓ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.59
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "CURUA",
@@ -436,8 +393,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "BAIXO AMAZONAS",
     "regiaoIntegracao": "BAIXO AMAZONAS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 72.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "CURUCA",
@@ -446,8 +402,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "GUAMÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 77.04
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "DOM ELISEU",
@@ -456,8 +411,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "RIO CAPIM",
-    "atualizacao": "JUNHO 2026",
-    "preco": 65.28
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "ELDORADO DO CARAJAS",
@@ -466,8 +420,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "CARAJÁS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 74.4
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "FARO",
@@ -476,8 +429,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "BAIXO AMAZONAS",
     "regiaoIntegracao": "BAIXO AMAZONAS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 72.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "FLORESTA DO ARAGUAIA",
@@ -486,8 +438,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "ARAGUAIA",
-    "atualizacao": "JUNHO 2026",
-    "preco": 69.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "GARRAFAO DO NORTE",
@@ -496,8 +447,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAPIM",
-    "atualizacao": "JUNHO 2026",
-    "preco": 65.28
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "GOIANESIA DO PARA",
@@ -506,8 +456,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "LAGO DE TUCURUÍ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 79.99
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "GURUPA",
@@ -516,8 +465,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "MARAJÓ",
     "regiaoIntegracao": "MARAJÓ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.59
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "IGARAPE-ACU",
@@ -526,8 +474,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "GUAMÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 77.04
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "IGARAPE-MIRI",
@@ -536,8 +483,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "TOCANTINS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 87.51
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "INHANGAPI",
@@ -546,8 +492,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "METROPOLITANA",
     "regiaoIntegracao": "GUAMÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 77.04
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "IPIXUNA DO PARA",
@@ -556,8 +501,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAPIM",
-    "atualizacao": "JUNHO 2026",
-    "preco": 65.28
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "IRITUIA",
@@ -566,8 +510,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAPIM",
-    "atualizacao": "JUNHO 2026",
-    "preco": 65.28
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "ITAITUBA",
@@ -576,8 +519,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDOESTE",
     "regiaoIntegracao": "TAPAJÓS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 87.51
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "ITUPIRANGA",
@@ -586,8 +528,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "LAGO DE TUCURUÍ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 79.99
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "JACAREACANGA",
@@ -596,8 +537,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDOESTE",
     "regiaoIntegracao": "TAPAJÓS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 87.51
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "JACUNDA",
@@ -606,8 +546,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "LAGO DE TUCURUÍ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 79.99
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "JURUTI",
@@ -616,8 +555,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "BAIXO AMAZONAS",
     "regiaoIntegracao": "BAIXO AMAZONAS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 72.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "LIMOEIRO DO AJURU",
@@ -626,8 +564,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "TOCANTINS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 87.51
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "MAE DO RIO",
@@ -636,8 +573,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAPIM",
-    "atualizacao": "JUNHO 2026",
-    "preco": 65.28
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "MAGALHAES BARATA",
@@ -646,8 +582,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "GUAMÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 77.04
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "MARABA",
@@ -656,8 +591,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "CARAJÁS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 74.4
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "MARACANA",
@@ -666,8 +600,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "GUAMÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 77.04
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "MARAPANIM",
@@ -676,8 +609,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "GUAMÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 77.04
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "MARITUBA",
@@ -686,8 +618,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "METROPOLITANA",
     "regiaoIntegracao": "GUAJARÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 69.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "MEDICILANDIA",
@@ -696,8 +627,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDOESTE",
     "regiaoIntegracao": "XINGU",
-    "atualizacao": "JUNHO 2026",
-    "preco": 76.32
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "MELGACO",
@@ -706,8 +636,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "MARAJÓ",
     "regiaoIntegracao": "MARAJÓ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.59
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "MOCAJUBA",
@@ -716,8 +645,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "TOCANTINS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 87.51
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "MOJU",
@@ -726,8 +654,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "TOCANTINS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 87.51
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "MOJUI DOS CAMPOS",
@@ -736,8 +663,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "BAIXO AMAZONAS",
     "regiaoIntegracao": "BAIXO AMAZONAS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 72.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "MONTE ALEGRE",
@@ -746,8 +672,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "BAIXO AMAZONAS",
     "regiaoIntegracao": "BAIXO AMAZONAS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 72.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "MOSQUEIRO",
@@ -756,8 +681,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "METROPOLITANA",
     "regiaoIntegracao": "GUAJARÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 69.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "MUANA",
@@ -766,8 +690,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "MARAJÓ",
     "regiaoIntegracao": "MARAJÓ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.59
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "NOVA ESPERANCA DO PIRIA",
@@ -776,8 +699,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAPIM",
-    "atualizacao": "JUNHO 2026",
-    "preco": 65.28
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "NOVA IPIXUNA",
@@ -786,8 +708,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "LAGO DE TUCURUÍ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 79.99
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "NOVA TIMBOTEUA",
@@ -796,8 +717,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAETÉ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.38
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "NOVO PROGRESSO",
@@ -806,8 +726,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDOESTE",
     "regiaoIntegracao": "TAPAJÓS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 87.51
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "NOVO REPARTIMENTO",
@@ -816,8 +735,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "LAGO DE TUCURUÍ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 79.99
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "OBIDOS",
@@ -826,8 +744,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "BAIXO AMAZONAS",
     "regiaoIntegracao": "BAIXO AMAZONAS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 72.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "OEIRAS DO PARA",
@@ -836,8 +753,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "TOCANTINS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 87.51
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "ORIXIMINA",
@@ -846,8 +762,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "BAIXO AMAZONAS",
     "regiaoIntegracao": "BAIXO AMAZONAS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 72.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "OUREM",
@@ -856,8 +771,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAPIM",
-    "atualizacao": "JUNHO 2026",
-    "preco": 65.28
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "OURILANDIA DO NORTE",
@@ -866,8 +780,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "ARAGUAIA",
-    "atualizacao": "JUNHO 2026",
-    "preco": 69.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "PACAJA",
@@ -876,8 +789,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDOESTE",
     "regiaoIntegracao": "XINGU",
-    "atualizacao": "JUNHO 2026",
-    "preco": 76.32
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "PALESTINA DO PARA",
@@ -886,8 +798,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "CARAJÁS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 74.4
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "PARAGOMINAS",
@@ -896,8 +807,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "RIO CAPIM",
-    "atualizacao": "JUNHO 2026",
-    "preco": 65.28
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "PARAUAPEBAS",
@@ -906,8 +816,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "CARAJÁS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 74.4
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "PAU DARCO",
@@ -916,8 +825,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "ARAGUAIA",
-    "atualizacao": "JUNHO 2026",
-    "preco": 69.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "PEIXE-BOI",
@@ -926,8 +834,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAETÉ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.38
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "PICARRA",
@@ -936,8 +843,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "CARAJÁS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 74.4
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "PLACAS",
@@ -946,8 +852,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "BAIXO AMAZONAS",
     "regiaoIntegracao": "XINGU",
-    "atualizacao": "JUNHO 2026",
-    "preco": 76.32
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "PONTA DE PEDRAS",
@@ -956,8 +861,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "MARAJÓ",
     "regiaoIntegracao": "MARAJÓ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.59
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "PORTEL",
@@ -966,8 +870,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "MARAJÓ",
     "regiaoIntegracao": "MARAJÓ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.59
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "PORTO DE MOZ",
@@ -976,8 +879,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "BAIXO AMAZONAS",
     "regiaoIntegracao": "XINGU",
-    "atualizacao": "JUNHO 2026",
-    "preco": 76.32
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "PRAINHA",
@@ -986,8 +888,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "BAIXO AMAZONAS",
     "regiaoIntegracao": "BAIXO AMAZONAS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 72.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "PRIMAVERA",
@@ -996,8 +897,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAETÉ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.38
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "QUATIPURU",
@@ -1006,8 +906,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAETÉ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.38
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "REDENCAO",
@@ -1016,8 +915,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "ARAGUAIA",
-    "atualizacao": "JUNHO 2026",
-    "preco": 69.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "RIO MARIA",
@@ -1026,8 +924,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "ARAGUAIA",
-    "atualizacao": "JUNHO 2026",
-    "preco": 69.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "RONDON DO PARA",
@@ -1036,8 +933,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "RIO CAPIM",
-    "atualizacao": "JUNHO 2026",
-    "preco": 65.28
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "RUROPOLIS",
@@ -1046,8 +942,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDOESTE",
     "regiaoIntegracao": "TAPAJÓS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 87.51
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SALINOPOLIS",
@@ -1056,8 +951,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAETÉ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.38
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SALVATERRA",
@@ -1066,8 +960,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "MARAJÓ",
     "regiaoIntegracao": "MARAJÓ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.59
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SANTA BARBARA DO PARA",
@@ -1076,8 +969,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "METROPOLITANA",
     "regiaoIntegracao": "GUAJARÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 69.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SANTA CRUZ DO ARARI",
@@ -1086,8 +978,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "MARAJÓ",
     "regiaoIntegracao": "MARAJÓ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.59
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SANTA IZABEL DO PARA",
@@ -1096,8 +987,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "METROPOLITANA",
     "regiaoIntegracao": "GUAMÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 77.04
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SANTA LUZIA DO PARA",
@@ -1106,8 +996,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAETÉ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.38
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SANTA MARIA DAS BARREIRAS",
@@ -1116,8 +1005,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "ARAGUAIA",
-    "atualizacao": "JUNHO 2026",
-    "preco": 69.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SANTA MARIA DO PARA",
@@ -1126,8 +1014,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "GUAMÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 77.04
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SANTANA DO ARAGUAIA",
@@ -1136,8 +1023,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "ARAGUAIA",
-    "atualizacao": "JUNHO 2026",
-    "preco": 69.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SANTAREM",
@@ -1146,8 +1032,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "BAIXO AMAZONAS",
     "regiaoIntegracao": "BAIXO AMAZONAS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 72.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SANTAREM NOVO",
@@ -1156,8 +1041,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAETÉ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.38
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SANTO ANTONIO DO TAUA",
@@ -1166,8 +1050,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "METROPOLITANA",
     "regiaoIntegracao": "GUAMÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 77.04
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SAO CAETANO DE ODIVELAS",
@@ -1176,8 +1059,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "GUAMÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 77.04
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SAO DOMINGOS DO ARAGUAIA",
@@ -1186,8 +1068,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "CARAJÁS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 74.4
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SAO DOMINGOS DO CAPIM",
@@ -1196,8 +1077,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "GUAMÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 77.04
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SAO FELIX DO XINGU",
@@ -1206,8 +1086,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "ARAGUAIA",
-    "atualizacao": "JUNHO 2026",
-    "preco": 69.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SAO FRANCISCO DO PARA",
@@ -1216,8 +1095,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "GUAMÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 77.04
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SAO GERALDO DO ARAGUAIA",
@@ -1226,8 +1104,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "CARAJÁS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 74.4
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SAO JOAO DA PONTA",
@@ -1236,8 +1113,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "GUAMÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 77.04
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SAO JOAO DE PIRABAS",
@@ -1246,8 +1122,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAETÉ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.38
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SAO JOAO DO ARAGUAIA",
@@ -1256,8 +1131,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "CARAJÁS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 74.4
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SAO MIGUEL DO GUAMA",
@@ -1266,8 +1140,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "GUAMÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 77.04
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SAO SEBASTIAO DA BOA VISTA",
@@ -1276,8 +1149,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "MARAJÓ",
     "regiaoIntegracao": "MARAJÓ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.59
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SAPUCAIA",
@@ -1286,8 +1158,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "ARAGUAIA",
-    "atualizacao": "JUNHO 2026",
-    "preco": 69.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SENADOR JOSE PORFIRIO",
@@ -1296,8 +1167,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDOESTE",
     "regiaoIntegracao": "XINGU",
-    "atualizacao": "JUNHO 2026",
-    "preco": 76.32
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "SOURE",
@@ -1306,8 +1176,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "MARAJÓ",
     "regiaoIntegracao": "MARAJÓ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.59
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "TAILANDIA",
@@ -1316,8 +1185,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "TOCANTINS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 87.51
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "TERRA ALTA",
@@ -1326,8 +1194,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "BAIXO AMAZONAS",
     "regiaoIntegracao": "GUAMÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 77.04
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "TERRA SANTA",
@@ -1336,8 +1203,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "BAIXO AMAZONAS",
     "regiaoIntegracao": "BAIXO AMAZONAS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 72.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "TOME ACU",
@@ -1346,8 +1212,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAPIM",
-    "atualizacao": "JUNHO 2026",
-    "preco": 65.28
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "TRACUATEUA",
@@ -1356,8 +1221,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAETÉ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.38
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "TRAIRAO",
@@ -1366,8 +1230,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDOESTE",
     "regiaoIntegracao": "TAPAJÓS",
-    "atualizacao": "JUNHO 2026",
-    "preco": 87.51
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "TUCUMA",
@@ -1376,8 +1239,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "ARAGUAIA",
-    "atualizacao": "JUNHO 2026",
-    "preco": 69.86
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "TUCURUI",
@@ -1386,8 +1248,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "LAGO DE TUCURUÍ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 79.99
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "ULIANOPOLIS",
@@ -1396,8 +1257,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "RIO CAPIM",
-    "atualizacao": "JUNHO 2026",
-    "preco": 65.28
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "URUARA",
@@ -1406,8 +1266,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDOESTE",
     "regiaoIntegracao": "XINGU",
-    "atualizacao": "JUNHO 2026",
-    "preco": 76.32
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "VIGIA",
@@ -1416,8 +1275,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "GUAMÁ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 77.04
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "VISEU",
@@ -1426,8 +1284,7 @@ window.REGIOES_DATA = [
     "atendido": "NÃO",
     "mesorregiao": "NORDESTE",
     "regiaoIntegracao": "RIO CAETÉ",
-    "atualizacao": "JUNHO 2026",
-    "preco": 89.38
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "VITORIA DO XINGU",
@@ -1436,8 +1293,7 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDOESTE",
     "regiaoIntegracao": "XINGU",
-    "atualizacao": "JUNHO 2026",
-    "preco": 76.32
+    "atualizacao": "JUNHO 2026"
   },
   {
     "municipio": "XINGUARA",
@@ -1446,7 +1302,6 @@ window.REGIOES_DATA = [
     "atendido": "SIM",
     "mesorregiao": "SUDESTE",
     "regiaoIntegracao": "ARAGUAIA",
-    "atualizacao": "JUNHO 2026",
-    "preco": 69.86
+    "atualizacao": "JUNHO 2026"
   }
 ];
